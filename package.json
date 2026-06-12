@@ -1,0 +1,10 @@
+{
+  "name": "bayan-specialty-hospital",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fictional UAE specialty hospital — demo fixture for the MAQ AI Voice Receptionist SaaS",
+  "scripts": {
+    "serve": "npx --yes serve ."
+  },
+  "license": "MIT"
+}
